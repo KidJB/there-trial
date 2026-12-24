@@ -1,0 +1,10 @@
+{
+ "version": 3,
+ "news": "Hides items you approved already, and updates itself",
+ "files": {
+  "there_trial.py": "71f27e62eea953d98c50402c993f027872f6d555a22519b8d86a2fba9696c250",
+  "panel.js": "3fb220bf2b64d8122081949ec6e9457170ec82edbd11c96c655e236442bce21f",
+  "README.txt": "2e52dd87a049d9e764cc6c65b88ddf520dd5dd193ae0e3d4e70009c1030f7c37",
+  "Start There Trial.bat": "564c2ab1f396f29de8ad34a8a02aa8ae59a19f42d34ef9896364664f70325e28"
+ }
+}
