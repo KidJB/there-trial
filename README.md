@@ -4,7 +4,9 @@ A small Windows program for There's *Product Submission Review* page. It gets tr
 
 ### [Download There_Trial.zip](https://github.com/KidJB/there-trial/releases/latest/download/There_Trial.zip)
 
-This is an unofficial tool made by a There member. It is not made or supported by There.
+![The list of items in review, with buttons to get trial copies and to approve items you tried](pictures/list.png)
+
+This is an unofficial tool made by a There member. It is not made or supported by There. The people and developers in the pictures are made up.
 
 ## What you need
 
@@ -53,6 +55,9 @@ Don't start it from inside the zip. It has to be unzipped first.
 1. Open the **There_Trial** folder and double-click **Start There Trial.bat**.
 2. Windows may warn you, because the file came from the internet. Click **Run**, or **More info** and then **Run anyway**. The files are plain text, so you can look inside them first.
 3. Click **Add a person** and type your name. It is only for the list on your PC.
+
+   <img src="pictures/start-window.png" width="420" alt="The first window, with a list of people, Add a person and Add to desktop">
+
 4. There's own sign-in page opens. Sign in with your There account, and the list appears.
 
 Tip: click **Add to desktop** in the first window to get a There Trial icon on your desktop.
@@ -64,12 +69,29 @@ Tip: click **Add to desktop** in the first window to get a There Trial icon on y
 3. Try each item. If it is fine, click **Tried, OK**.
 4. Click **Approve the ... I tried** to approve the ones you marked.
 
+### Everything by one developer
+
+Type `@` and their name in the search box, or click the `@name` beside an item.
+
+![The search box with @TikiTina, showing only the items by that developer](pictures/search-by-developer.png)
+
+### My Submissions
+
+Click your name at the top right, then **My Submissions**. It shows your own pending and approved items.
+
+![My Submissions, with a Pending and an Approved tab](pictures/my-submissions.png)
+
+To take a pending item out of review, click **Cancel** beside it. It asks first, because it can't be undone.
+
+<img src="pictures/cancel.png" width="640" alt="The question before a submission is cancelled, with the buttons Keep it and Yes, cancel it">
+
+### Other things
+
 | To do this | Do that |
 | --- | --- |
 | Find items by name | Type part of the name in the search box |
-| See everything by one developer | Type `@` and their name, for example `@TheirName` |
-| See your own submissions | Click your name at the top right, then **My Submissions** |
-| Take your own item out of review | In **My Submissions**, click **Cancel** beside it. It asks first, because it can't be undone |
+| Get another copy of one item | Click **Get copy** beside it |
+| Approve one item | Click **Approve...** beside it |
 | Switch to someone else | Click **Switch user** |
 
 `README.txt` in the folder explains every button.
