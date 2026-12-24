@@ -1,10 +1,10 @@
 {
- "version": 4,
- "news": "Shows the version number in the title bar. Two people starting at the same moment no longer upset the list.",
+ "version": 5,
+ "news": "New look. Shows everything in review. Search by developer with @name.",
  "files": {
-  "there_trial.py": "3b2a781c34e954c3b0e6757b02e6739e7e1e5b80f8b21cb86d9611e39b4fca7a",
-  "panel.js": "78295512cc8e073928cda29132210349e5cb1c7d8ca238371af0a4745be5b2fd",
-  "README.txt": "bd35d58d3a197ff5bfd7836f5bdb254428683a1ddb8c9c7b4defb38b7913da0a",
+  "there_trial.py": "4ce5c50abeccea448214b9c795fbcac4b2c43c0f91d442265a175bdb579c5d03",
+  "panel.js": "24683b5d7740e288d67831b2a53c9ab9f89c244035cef871589718b92055aaa3",
+  "README.txt": "c1bbc72f6e04790ad1a551fac8526b31c1dbc330793423d515b1926f09c095ae",
   "Start There Trial.bat": "564c2ab1f396f29de8ad34a8a02aa8ae59a19f42d34ef9896364664f70325e28"
  }
 }
