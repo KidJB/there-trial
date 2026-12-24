@@ -1,10 +1,9 @@
 {
- "version": 6,
- "news": "No address bar anymore. Click your name for My Submissions: your pending and approved items, with a Cancel button.",
+ "version": 7,
+ "news": "There Trial.exe: new people don't have to install Python anymore. Yours keeps working as it is.",
  "files": {
-  "there_trial.py": "98b024c99c9b0c93f657b5dca558a38e303ab405542f162efcde965ca0f46ca5",
+  "there_trial.py": "80cbc1966b9a48ecd0bef123081cd2478cda7b6438e702ab1e9a2532dc1990fa",
   "panel.js": "0eb5159a561d018fb831e48ce77ae1d791e13670b53b9ea187bd574e6bac0df2",
-  "README.txt": "b9b926554ac8e22d349ee94fc955c4b6ddabd81121f410f6449d46562deb2da0",
-  "Start There Trial.bat": "564c2ab1f396f29de8ad34a8a02aa8ae59a19f42d34ef9896364664f70325e28"
+  "README.txt": "2a9c256935d8bf8dc65ecf7991edc6f3ef90973fba538626cee7c60733fa5d98"
  }
 }
