@@ -1,10 +1,10 @@
 {
- "version": 5,
- "news": "New look. Shows everything in review. Search by developer with @name.",
+ "version": 6,
+ "news": "No address bar anymore. Click your name for My Submissions: your pending and approved items, with a Cancel button.",
  "files": {
-  "there_trial.py": "4ce5c50abeccea448214b9c795fbcac4b2c43c0f91d442265a175bdb579c5d03",
-  "panel.js": "24683b5d7740e288d67831b2a53c9ab9f89c244035cef871589718b92055aaa3",
-  "README.txt": "c1bbc72f6e04790ad1a551fac8526b31c1dbc330793423d515b1926f09c095ae",
+  "there_trial.py": "98b024c99c9b0c93f657b5dca558a38e303ab405542f162efcde965ca0f46ca5",
+  "panel.js": "0eb5159a561d018fb831e48ce77ae1d791e13670b53b9ea187bd574e6bac0df2",
+  "README.txt": "b9b926554ac8e22d349ee94fc955c4b6ddabd81121f410f6449d46562deb2da0",
   "Start There Trial.bat": "564c2ab1f396f29de8ad34a8a02aa8ae59a19f42d34ef9896364664f70325e28"
  }
 }
