@@ -1,10 +1,10 @@
 {
- "version": 3,
- "news": "Hides items you approved already, and updates itself",
+ "version": 4,
+ "news": "Shows the version number in the title bar. Two people starting at the same moment no longer upset the list.",
  "files": {
-  "there_trial.py": "71f27e62eea953d98c50402c993f027872f6d555a22519b8d86a2fba9696c250",
-  "panel.js": "3fb220bf2b64d8122081949ec6e9457170ec82edbd11c96c655e236442bce21f",
-  "README.txt": "2e52dd87a049d9e764cc6c65b88ddf520dd5dd193ae0e3d4e70009c1030f7c37",
+  "there_trial.py": "3b2a781c34e954c3b0e6757b02e6739e7e1e5b80f8b21cb86d9611e39b4fca7a",
+  "panel.js": "78295512cc8e073928cda29132210349e5cb1c7d8ca238371af0a4745be5b2fd",
+  "README.txt": "bd35d58d3a197ff5bfd7836f5bdb254428683a1ddb8c9c7b4defb38b7913da0a",
   "Start There Trial.bat": "564c2ab1f396f29de8ad34a8a02aa8ae59a19f42d34ef9896364664f70325e28"
  }
 }
