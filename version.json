@@ -1,9 +1,9 @@
 {
- "version": 7,
- "news": "There Trial.exe: new people don't have to install Python anymore. Yours keeps working as it is.",
+ "version": 8,
+ "news": "New: right-click a person's @name to hide everything they have in the list for now. \"Hidden people\" at the top brings it back.",
  "files": {
-  "there_trial.py": "80cbc1966b9a48ecd0bef123081cd2478cda7b6438e702ab1e9a2532dc1990fa",
-  "panel.js": "0eb5159a561d018fb831e48ce77ae1d791e13670b53b9ea187bd574e6bac0df2",
-  "README.txt": "2a9c256935d8bf8dc65ecf7991edc6f3ef90973fba538626cee7c60733fa5d98"
+  "there_trial.py": "281ee97c0fb0f0b41fe806234b9d6552b441ce881920dc5eb84b71370683046a",
+  "panel.js": "8f4d74531aa77fffd0e58df8d7bed9701035879de9913d9739686c294bab2539",
+  "README.txt": "988226c8c054c512910cd11854afede3e1eec44a55957e821bcddac378acbb8f"
  }
 }
